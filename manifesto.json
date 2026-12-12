@@ -1,0 +1,31 @@
+{
+ "versao": "1.11.5",
+ "notas": "Atualização pela internet sem chave: o app baixa as versões novas do GitHub sozinho, mesmo fora da loja.",
+ "partes": [
+  {
+   "nome": "onled.parte0",
+   "tamanho": 24117248
+  },
+  {
+   "nome": "onled.parte1",
+   "tamanho": 24117248
+  },
+  {
+   "nome": "onled.parte2",
+   "tamanho": 24117248
+  },
+  {
+   "nome": "onled.parte3",
+   "tamanho": 24117248
+  },
+  {
+   "nome": "onled.parte4",
+   "tamanho": 24117248
+  },
+  {
+   "nome": "onled.parte5",
+   "tamanho": 3406300
+  }
+ ],
+ "sha256": "f8edf67e186e47ab51df1aaca4d135e0d7cd0820d7b13429d8323b10100a8133"
+}
