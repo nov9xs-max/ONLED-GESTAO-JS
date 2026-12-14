@@ -1,4 +1,4 @@
-# ONLED Logística: atualizações
+# ONLED Gestão: atualizações
 
 ## Instalar num computador novo
 Baixe **[Instalar-ONLED.exe](https://github.com/nov9xs-max/onled-atualizacoes/raw/main/Instalar-ONLED.exe)** e abra. Ele baixa a versão mais nova pela internet e abre o instalador.

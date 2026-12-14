@@ -1,6 +1,6 @@
 {
- "versao": "1.11.5",
- "notas": "Atualização pela internet sem chave: o app baixa as versões novas do GitHub sozinho, mesmo fora da loja.",
+ "versao": "1.12.0",
+ "notas": "Novo nome: ONLED Gestão. Seus dados e pastas continuam no mesmo lugar.",
  "partes": [
   {
    "nome": "onled.parte0",
@@ -24,8 +24,8 @@
   },
   {
    "nome": "onled.parte5",
-   "tamanho": 3406300
+   "tamanho": 3400995
   }
  ],
- "sha256": "f8edf67e186e47ab51df1aaca4d135e0d7cd0820d7b13429d8323b10100a8133"
+ "sha256": "dafb2fed9c1b1ff0500604fe6c907b1bc666c485fcbcde72384bc77073d70e88"
 }
