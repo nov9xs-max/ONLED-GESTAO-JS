@@ -1,6 +1,6 @@
 {
- "versao": "1.12.0",
- "notas": "Novo nome: ONLED Gestão. Seus dados e pastas continuam no mesmo lugar.",
+ "versao": "1.12.1",
+ "notas": "O segundo computador reencontra o principal sozinho se o endereço dele mudar na rede.",
  "partes": [
   {
    "nome": "onled.parte0",
@@ -24,8 +24,8 @@
   },
   {
    "nome": "onled.parte5",
-   "tamanho": 3400995
+   "tamanho": 3396831
   }
  ],
- "sha256": "dafb2fed9c1b1ff0500604fe6c907b1bc666c485fcbcde72384bc77073d70e88"
+ "sha256": "c70996a4489b41e013e29c8fc357e0cefba6054511ba4a6fe5a26f34a143e737"
 }
