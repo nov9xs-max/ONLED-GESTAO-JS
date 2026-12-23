@@ -1,6 +1,6 @@
 {
- "versao": "1.12.1",
- "notas": "O segundo computador reencontra o principal sozinho se o endereço dele mudar na rede.",
+ "versao": "1.13.2",
+ "notas": "Novo orçamento em PDF com valor total e aviso sobre possíveis alterações durante a manutenção. Removido o PDF de entrada.",
  "partes": [
   {
    "nome": "onled.parte0",
@@ -24,8 +24,8 @@
   },
   {
    "nome": "onled.parte5",
-   "tamanho": 3396831
+   "tamanho": 3004566
   }
  ],
- "sha256": "c70996a4489b41e013e29c8fc357e0cefba6054511ba4a6fe5a26f34a143e737"
+ "sha256": "4c164925606fd97c40b3e79011d296861a9a29bd5610838acd5154da5fbb60f9"
 }
