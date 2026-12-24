@@ -1,6 +1,6 @@
 {
- "versao": "1.13.2",
- "notas": "Novo orçamento em PDF com valor total e aviso sobre possíveis alterações durante a manutenção. Removido o PDF de entrada.",
+ "versao": "1.14.0",
+ "notas": "Computador dos funcionários mostra só a entrada deles, e os nomes novos aparecem sozinhos. Olhinho para esconder os valores do Painel. Som na abertura. Orçamento em PDF melhor ajustado à folha.",
  "partes": [
   {
    "nome": "onled.parte0",
@@ -24,8 +24,8 @@
   },
   {
    "nome": "onled.parte5",
-   "tamanho": 3004566
+   "tamanho": 2919813
   }
  ],
- "sha256": "4c164925606fd97c40b3e79011d296861a9a29bd5610838acd5154da5fbb60f9"
+ "sha256": "7829b33c3d917d43af9d20e8c38785550aa55a0ff08a315d03a0b96e02fc7fc6"
 }
