@@ -1,6 +1,6 @@
 {
- "versao": "1.14.0",
- "notas": "Computador dos funcionários mostra só a entrada deles, e os nomes novos aparecem sozinhos. Olhinho para esconder os valores do Painel. Som na abertura. Orçamento em PDF melhor ajustado à folha.",
+ "versao": "1.14.1",
+ "notas": "Corrige o nome Gestão no instalador e nos atalhos. Computador dos funcionários mostra só a entrada deles, e os nomes novos aparecem sozinhos. Olhinho para esconder os valores do Painel. Som na abertura. Orçamento em PDF melhor ajustado à folha.",
  "partes": [
   {
    "nome": "onled.parte0",
@@ -24,8 +24,8 @@
   },
   {
    "nome": "onled.parte5",
-   "tamanho": 2919813
+   "tamanho": 2946741
   }
  ],
- "sha256": "7829b33c3d917d43af9d20e8c38785550aa55a0ff08a315d03a0b96e02fc7fc6"
+ "sha256": "d6d3230dde5afb02b33960666dc42c446a4df977aeb1f9fb65d6a54f055c4b45"
 }
